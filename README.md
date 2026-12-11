@@ -21,4 +21,13 @@ pnpm server
 | [`source/notebooks/`](source/notebooks) | 주제별 노트 |
 | [`_config.yml`](_config.yml) | 사이트 설정 |
 
+## 글과 노트 추가
+
+블로그 글은 `source/_posts/`에 추가하고, 노트는 `source/notebooks/` 아래 주제별 폴더에 둡니다. 새 노트를 사이트 목차에 표시하려면 [노트 데이터](source/_data/notebooks)의 해당 목록에도 항목을 추가합니다.
+
+```sh
+pnpm exec hexo new post "새 글 제목"
+pnpm build
+```
+
 GitHub Pages는 `gh-pages` 브랜치의 루트를 제공합니다.
